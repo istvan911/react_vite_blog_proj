@@ -1,8 +1,32 @@
-# React + Vite
+Blog Frontend szoftver (végleges verzió)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Készítette: [Nagy István János]  
+Év: 2025
 
-Currently, two official plugins are available:
+Előfeltételek:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A program futtatásához az alábbi eszköz telepítése szükséges a gépen:
+Node.js (ajánlott verzió: v18 vagy újabb)
+
+Telepítés és indítás
+
+1. Forráskód beszerzése
+Töltsd le a projektet ZIP formátumban a GitHub oldalról és csomagold ki, vagy klónozd a repository-t:
+
+git clone https://github.com/istvan911/react_vite_blog_proj.git
+
+cd react_vite_blog_proj
+
+2. Függőségek telepítése
+
+Nyiss egy terminált a projekt gyökérkönyvtárában (ahol a package.json fájl is található), és telepítsd a szükséges csomagokat:
+
+npm install
+
+3. Alkalmazás indítása
+
+A fejlesztői szerver elindításához futtasd az alábbi parancsot terminálban:
+
+npm run dev
+
+Az indítás után a terminálban megjelenik a helyi elérhetőség (alapértelmezetten: http://localhost:5173), ezt megnyitva a böngészőben használható az alkalmazás.
