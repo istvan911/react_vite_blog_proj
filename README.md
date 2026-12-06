@@ -30,3 +30,8 @@ A fejlesztői szerver elindításához futtasd az alábbi parancsot terminálban
 npm run dev
 
 Az indítás után a terminálban megjelenik a helyi elérhetőség (alapértelmezetten: http://localhost:5173), ezt megnyitva a böngészőben használható az alkalmazás.
+
+Bejelentkezés teszteléséhez felhasználónév és jelszó:
+
+Felhasználónév: johndoe
+Jelszó: password123
